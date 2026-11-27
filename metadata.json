@@ -1,0 +1,6 @@
+{
+  "name": "Support Triage Inbox",
+  "description": "Customer-support ticket triage dashboard for support agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
